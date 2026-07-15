@@ -1,0 +1,8 @@
+{
+  "name": "intro-claude-code-team-kit",
+  "version": "0.1.0",
+  "description": "Intro workshop team kit: commands, agents, and a skill.",
+  "commands": ["../.claude/commands"],
+  "agents": ["../.claude/agents"],
+  "skills": "../.claude/skills"
+}
